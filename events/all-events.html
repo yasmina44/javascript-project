@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Events</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            padding: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            margin: 10px;
+            font-size: 18px;
+        }
+
+        h1 {
+            transition: 0.3s;
+        }
+
+        input, select {
+            padding: 10px;
+            margin: 10px 0;
+            width: 250px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <h1 id="title">JavaScript Events Example</h1>
+
+    <!-- Click Event -->
+    <button id="clickBtn">Click Me</button>
+
+    <!-- Double Click Event -->
+    <button id="doubleBtn">Double Click Me</button>
+
+    <br>
+
+    <!-- Keyboard Events -->
+    <input type="text" id="username" placeholder="Type something">
+
+    <br>
+
+    <!-- Change Event -->
+    <select id="country">
+        <option value="">Choose Country</option>
+        <option value="Somalia">Somalia</option>
+        <option value="Kenya">Kenya</option>
+        <option value="Ethiopia">Ethiopia</option>
+    </select>
+
+    <br>
+
+    <!-- Submit Event -->
+    <form id="myForm">
+
+        <input type="text" placeholder="Enter your name">
+
+        <button type="submit">Submit Form</button>
+
+    </form>
+
+    <script>
+
+        // CLICK EVENT
+        let clickBtn = document.getElementById("clickBtn");
+
+        clickBtn.addEventListener("click", function () {
+
+            alert("Button Clicked!");
+
+        });
+
+
+        // DOUBLE CLICK EVENT
+        let doubleBtn = document.getElementById("doubleBtn");
+
+        doubleBtn.addEventListener("dblclick", function () {
+
+            alert("Double Clicked!");
+
+        });
+
+
+        // MOUSEOVER EVENT
+        let title = document.getElementById("title");
+
+        title.addEventListener("mouseover", function () {
+
+            title.style.color = "blue";
+            title.style.fontSize = "60px";
+
+        });
+
+
+        // MOUSEOUT EVENT
+        title.addEventListener("mouseout", function () {
+
+            title.style.color = "black";
+            title.style.fontSize = "40px";
+
+        });
+
+
+        // INPUT EVENT
+        let username = document.getElementById("username");
+
+        username.addEventListener("input", function () {
+
+            console.log(username.value);
+
+        });
+
+
+        // KEYDOWN EVENT
+        username.addEventListener("keydown", function () {
+
+            console.log("Key Pressed");
+
+        });
+
+
+        // KEYUP EVENT
+        username.addEventListener("keyup", function () {
+
+            console.log("Key Released");
+
+        });
+
+
+        // CHANGE EVENT
+        let country = document.getElementById("country");
+
+        country.addEventListener("change", function () {
+
+            alert("Selected Country: " + country.value);
+
+        });
+
+
+        // SUBMIT EVENT
+        let form = document.getElementById("myForm");
+
+        form.addEventListener("submit", function (event) {
+
+            event.preventDefault();
+
+            alert("Form Submitted!");
+
+        });
+
+
+        // LOAD EVENT
+        window.addEventListener("load", function () {
+
+            console.log("Page Loaded Successfully");
+
+        });
+
+    </script>
+
+</body>
+</html>

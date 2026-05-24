@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Real Cookies Demo</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f4f4f4;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .box {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            text-align: center;
+            width: 320px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+        }
+
+        input {
+            width: 90%;
+            padding: 10px;
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            width: 95%;
+            border: none;
+            background: black;
+            color: white;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        h3 {
+            margin-top: 15px;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>🍪 Real Cookie System</h2>
+
+    <input type="text" id="username" placeholder="Enter your name">
+
+    <button onclick="setCookie()">Save Cookie</button>
+    <button onclick="getCookie()">Show Cookie</button>
+    <button onclick="deleteCookie()">Delete Cookie</button>
+
+    <h3 id="result"></h3>
+</div>
+
+<script src="cookie.js"></script>
+
+</body>
+</html>
